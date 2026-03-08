@@ -2,7 +2,7 @@
 
 1. Download https://nodejs.org/en when you have downloaded this restart your computer
 2. Open VSC and click the Terminal and New Terminal
-3. When you opened in the Terminal paste node inxed.js
+3. When you opened in the Terminal paste node index.js
 4. Open `index.js`
 5. Go to Discord Developer create a discord bot
 6. Go to Section Bot and click on:
